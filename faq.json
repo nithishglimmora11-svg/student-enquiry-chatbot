@@ -1,0 +1,83 @@
+
+{
+  "courses": {
+    "keywords": [
+      "courses",
+      "course",
+      "training",
+      "programs",
+      "classes"
+    ],
+    "response": "We offer Full Stack Python Development, Data Analytics, Web Development and AI-related training programs."
+  },
+  "fees": {
+    "keywords": [
+      "fees",
+      "fee",
+      "course cost",
+      "price",
+      "charges"
+    ],
+    "response": "Course fees depend on the selected training program. Please contact our training team for the latest fee details."
+  },
+  "duration": {
+    "keywords": [
+      "duration",
+      "how many months",
+      "how long",
+      "course period"
+    ],
+    "response": "The course duration depends on the program. Full Stack Python training is planned as a 3-month program."
+  },
+  "internship": {
+    "keywords": [
+      "internship",
+      "intern",
+      "internship program"
+    ],
+    "response": "We provide practical internship training in areas such as Data Analytics and development. Contact our team for current batches."
+  },
+  "certificate": {
+    "keywords": [
+      "certificate",
+      "certification",
+      "completion certificate"
+    ],
+    "response": "Certificate availability and eligibility depend on the training program and its completion requirements."
+  },
+  "online": {
+    "keywords": [
+      "online",
+      "remote",
+      "online classes"
+    ],
+    "response": "Please contact our training team to confirm the available online training options."
+  },
+  "offline": {
+    "keywords": [
+      "offline",
+      "classroom",
+      "direct class"
+    ],
+    "response": "Please contact our training team to confirm classroom training availability."
+  },
+  "placement": {
+    "keywords": [
+      "placement",
+      "job",
+      "career",
+      "job assistance"
+    ],
+    "response": "Please contact our training team to learn about the current career guidance and placement assistance options."
+  },
+  "contact": {
+    "keywords": [
+      "contact",
+      "phone",
+      "email",
+      "address",
+      "location"
+    ],
+    "response": "Please contact the training team through the official RRC Technologies contact channels for enquiry assistance."
+  }
+}

@@ -1,0 +1,95 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Student Enquiry Chatbot</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <main class="container">
+
+        <section class="card">
+
+            <div class="header">
+                <h1>Student Enquiry Chatbot</h1>
+                <p>Ask us about courses, fees and internships.</p>
+            </div>
+
+            <!-- Student Registration -->
+            <form id="registrationForm">
+
+                <h2>Student Registration</h2>
+
+                <input
+                    type="text"
+                    id="studentName"
+                    placeholder="Enter your name"
+                    required
+                >
+
+                <input
+                    type="text"
+                    id="studentCourse"
+                    placeholder="Interested course"
+                    required
+                >
+
+                <input
+                    type="text"
+                    id="studentLocation"
+                    placeholder="Your location"
+                >
+
+                <button type="submit">
+                    Start Enquiry
+                </button>
+
+            </form>
+
+            <!-- Chat Section -->
+            <section id="chatSection" hidden>
+
+                <div class="student-info">
+                    <span id="welcomeMessage"></span>
+
+                    <button id="endSessionButton" type="button">
+                        End Session
+                    </button>
+                </div>
+
+                <div id="chatMessages" class="chat-messages">
+
+                </div>
+
+                <form id="chatForm" class="chat-form">
+
+                    <input
+                        type="text"
+                        id="messageInput"
+                        placeholder="Type your question..."
+                        required
+                    >
+
+                    <button type="submit">
+                        Send
+                    </button>
+
+                </form>
+
+            </section>
+
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
